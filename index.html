@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Scouts de Rejiche (الكشافة التونسية فوج رجيش) — Groupe scout local à Rejiche, Mahdia, fondé en 1948.">
+  <title>Scouts de Rejiche — الكشافة التونسية فوج رجيش</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Scouts de Rejiche">
+        <!-- Remplacez ce SVG par le logo officiel du groupe si vous disposez du fichier PNG/SVG. -->
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+          <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1" stroke-dasharray="2 2"/>
+          <path d="M24 10c2.2 3.8 4.4 7.3 4.4 10.6 0 2.5-1.2 4.1-2.7 4.7 2-.5 4.2-.8 6.3 0 1.4.5 2.4 1.8 2.1 3.4-.3 1.8-1.9 2.9-3.9 2.8-1.6-.1-2.9-.8-4.2-1.7.4 2.1 1.4 4.1 2.9 5.5H19.1c1.5-1.4 2.5-3.4 2.9-5.5-1.3.9-2.6 1.6-4.2 1.7-2 .1-3.6-1-3.9-2.8-.3-1.6.7-2.9 2.1-3.4 2.1-.8 4.3-.5 6.3 0-1.5-.6-2.7-2.2-2.7-4.7 0-3.3 2.2-6.8 4.4-10.6Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title" data-i18n="brandTitle">Scouts de Rejiche</span>
+          <span class="brand-sub" data-i18n="brandSub">Mahdia · 1948</span>
+        </span>
+      </a>
+
+      <div class="nav-group">
+        <nav aria-label="Navigation principale">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#presentation" data-i18n="navAbout">Présentation</a></li>
+            <li><a href="#unites" data-i18n="navUnits">Unités</a></li>
+            <li><a href="#activites" data-i18n="navActivities">Activités &amp; Camps</a></li>
+            <li><a href="#galerie" data-i18n="navGallery">Galerie</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Langue">
+          <button type="button" class="lang-btn is-active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-i18n="menuBtn">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Accueil">
+      <!-- Remplacez cover.jpg par une vraie photo du groupe pour le bandeau d’accueil. -->
+      <img class="hero-bg" src="cover.jpg" alt="Campement scout sous les oliviers près de la mer à Mahdia">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-eyebrow" data-i18n="heroEyebrow">Rejiche, Mahdia · Depuis 1948</p>
+          <h1 data-i18n="heroTitle">Scouts de Rejiche</h1>
+          <p class="hero-ar-sub" data-i18n="heroArSub">الكشافة التونسية · فوج رجيش</p>
+          <p class="hero-lead" data-i18n="heroLead">
+            Groupe scout local engagé dans l’éducation des jeunes, la vie en plein air, la solidarité et le service de la ville de Rejiche.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-hero-light" href="#contact" data-i18n="heroCtaPrimary">Nous contacter</a>
+            <a class="btn btn-hero-outline" href="#galerie" data-i18n="heroCtaSecondary">Voir les photos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="heritage-strip" aria-label="Repères du groupe">
+      <div class="container heritage-strip-inner">
+        <div class="heritage-item">
+          <span class="heritage-num">1948</span>
+          <span class="heritage-label" data-i18n="stripFounded">Année de fondation</span>
+        </div>
+        <div class="heritage-item">
+          <span class="heritage-num">04</span>
+          <span class="heritage-label" data-i18n="stripUnits">Unités par âge</span>
+        </div>
+        <div class="heritage-item">
+          <span class="heritage-num" data-i18n="stripTownNum">Rejiche</span>
+          <span class="heritage-label" data-i18n="stripTown">Gouvernorat de Mahdia</span>
+        </div>
+        <div class="heritage-item">
+          <span class="heritage-num" data-i18n="stripLocalNum">Rue Sidi Massoud</span>
+          <span class="heritage-label" data-i18n="stripLocal">Local du groupe</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="presentation" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="aboutKicker">Le groupe</p>
+            <h2 id="about-title" data-i18n="aboutTitle">Un ancrage local à Rejiche depuis 1948</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p data-i18n="aboutP1">
+              Rattaché aux <strong>Scouts Tunisiens (الكشافة التونسية)</strong>, le groupe <strong>فوج رجيش</strong> accompagne les enfants et les jeunes de la région à travers des sorties de plein air, des camps, des ateliers pratiques et des actions citoyennes.
+            </p>
+            <p data-i18n="aboutP2">
+              Fidèle à la méthode scoute, notre local de la rue Sidi Massoud reste un lieu ouvert aux familles, aux anciens scouts et à tous ceux qui souhaitent participer à la vie du groupe.
+            </p>
+          </div>
+
+          <dl class="ledger">
+            <div class="ledger-row">
+              <dt data-i18n="dtFounded">Fondation</dt>
+              <dd data-i18n="ddFounded">1948</dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="dtRegion">Gouvernorat</dt>
+              <dd data-i18n="ddRegion">Mahdia, Tunisie</dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="dtAddress">Adresse</dt>
+              <dd data-i18n="ddAddress">Rue Sidi Massoud, Rejiche</dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="dtPhone">Téléphone</dt>
+              <dd>
+                <span class="ledger-value-wrap">
+                  <a href="tel:+21654055842" dir="ltr">+216 54 055 842</a>
+                  <button type="button" class="copy-btn" data-copy="+21654055842" data-i18n="copy">Copier</button>
+                </span>
+              </dd>
+            </div>
+            <div class="ledger-row">
+              <dt data-i18n="dtEmail">E-mail</dt>
+              <dd>
+                <span class="ledger-value-wrap">
+                  <a href="mailto:scoutrajiche1948@gmail.com" dir="ltr">scoutrajiche1948@gmail.com</a>
+                  <button type="button" class="copy-btn" data-copy="scoutrajiche1948@gmail.com" data-i18n="copy">Copier</button>
+                </span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="unites" aria-labelledby="units-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="unitsKicker">Parcours</p>
+            <h2 id="units-title" data-i18n="unitsTitle">Les unités du groupe</h2>
+          </div>
+          <p class="section-note" data-i18n="unitsNote">
+            Une progression éducative adaptée à chaque tranche d’âge, encadrée par des chefs bénévoles.
+          </p>
+        </div>
+
+        <div class="units-list">
+          <article class="unit-item">
+            <div class="unit-num">01</div>
+            <div>
+              <h3 data-i18n="u1Title">Louveteaux &amp; Fleurettes</h3>
+              <p data-i18n="u1Desc">Jeux collectifs, découverte de la nature et premiers pas dans la vie d’équipe pour les plus jeunes.</p>
+            </div>
+          </article>
+
+          <article class="unit-item">
+            <div class="unit-num">02</div>
+            <div>
+              <h3 data-i18n="u2Title">Éclaireurs &amp; Guides</h3>
+              <p data-i18n="u2Desc">Campisme, orientation, techniques scoutes, autonomie et entraide sur le terrain.</p>
+            </div>
+          </article>
+
+          <article class="unit-item">
+            <div class="unit-num">03</div>
+            <div>
+              <h3 data-i18n="u3Title">Routiers &amp; Guides Aînées</h3>
+              <p data-i18n="u3Desc">Service communautaire, actions solidaires à Rejiche et prise de responsabilité.</p>
+            </div>
+          </article>
+
+          <article class="unit-item">
+            <div class="unit-num">04</div>
+            <div>
+              <h3 data-i18n="u4Title">Chefs &amp; Cadres</h3>
+              <p data-i18n="u4Desc">Animation, formation continue et transmission des valeurs scoutes entre générations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="activites" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="actKicker">Carnet de route</p>
+            <h2 id="activities-title" data-i18n="actTitle">Activités &amp; Camps</h2>
+          </div>
+          <p class="section-note" data-i18n="actNote">
+            Retrouvez ici les camps, sorties, actions et ateliers du groupe. Vous pouvez ajouter une nouvelle fiche ou modifier la liste dans script.js.
+          </p>
+        </div>
+
+        <div class="activities-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filtrer par catégorie">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" data-i18n="fltAll">Tout</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="camp" data-i18n="fltCamp">Camps</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="sortie" data-i18n="fltSortie">Sorties</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="action" data-i18n="fltAction">Actions</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="atelier" data-i18n="fltAtelier">Ateliers</button>
+          </div>
+
+          <button type="button" class="btn btn-outline-dark" id="open-add-activity" data-i18n="actAddBtn">+ Ajouter une activité</button>
+        </div>
+
+        <div class="activities-grid" id="activities-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="galerie" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="galleryKicker">En images</p>
+            <h2 id="gallery-title" data-i18n="galleryTitle">Vie de camp &amp; sorties</h2>
+          </div>
+          <p class="section-note" data-i18n="galleryNote">
+            Cliquez sur une photo pour l’agrandir. Remplacez photo-1.jpg à photo-3.jpg par vos photos officielles.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item is-wide">
+            <button type="button" class="gallery-btn">
+              <img src="photo-1.jpg" alt="Scouts rassemblés sous les pins face à la mer" loading="lazy">
+            </button>
+            <figcaption>
+              <span data-i18n="cap1">Camp d’été sous les oliviers, côte de Mahdia</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button type="button" class="gallery-btn">
+              <img src="photo-2.jpg" alt="Veillée au feu de camp au crépuscule" loading="lazy">
+            </button>
+            <figcaption>
+              <span data-i18n="cap2">Veillée au feu de camp au crépuscule</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item is-third">
+            <button type="button" class="gallery-btn">
+              <img src="photo-3.jpg" alt="Tentes en toile et coin cuisine de patrouille" loading="lazy">
+            </button>
+            <figcaption>
+              <span data-i18n="cap3">Installation des tentes et vie de patrouille</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker" data-i18n="contactKicker">Écrire ou appeler</p>
+            <h2 id="contact-title" data-i18n="contactTitle">Prendre contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <p data-i18n="contactIntro">
+              Pour une inscription, un partenariat ou toute information pratique, joignez directement le groupe par téléphone ou par e-mail.
+            </p>
+            <div class="contact-list">
+              <div class="contact-item">
+                <span data-i18n="lblAddress">Local du groupe</span>
+                <strong data-i18n="ddAddress">Rue Sidi Massoud, Rejiche</strong>
+              </div>
+              <div class="contact-item">
+                <span data-i18n="lblPhone">Téléphone</span>
+                <a href="tel:+21654055842" dir="ltr">+216 54 055 842</a>
+              </div>
+              <div class="contact-item">
+                <span data-i18n="lblEmail">E-mail</span>
+                <a href="mailto:scoutrajiche1948@gmail.com" dir="ltr">scoutrajiche1948@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <span data-i18n="lblFb">Facebook</span>
+                <a href="https://www.facebook.com/share/1EN85pXGmF/" target="_blank" rel="noopener noreferrer" data-i18n="fbLinkText">Page Facebook du groupe →</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="field-name" data-i18n="formName">Nom complet</label>
+              <input id="field-name" name="name" type="text" required data-i18n-ph="formNamePh" placeholder="Votre nom">
+            </div>
+            <div class="form-row">
+              <label for="field-subject" data-i18n="formSubject">Objet</label>
+              <input id="field-subject" name="subject" type="text" data-i18n-ph="formSubjectPh" placeholder="Inscription, renseignement, activité…">
+            </div>
+            <div class="form-row">
+              <label for="field-message" data-i18n="formMsg">Message</label>
+              <textarea id="field-message" name="message" required data-i18n-ph="formMsgPh" placeholder="Écrivez votre message ici…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Préparer l’e-mail</button>
+            <p class="form-hint" data-i18n="formHint">
+              Ce bouton ouvre votre messagerie avec un brouillon prérempli vers scoutrajiche1948@gmail.com.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="2"/>
+          <path d="M24 10c2.2 3.8 4.4 7.3 4.4 10.6 0 2.5-1.2 4.1-2.7 4.7 2-.5 4.2-.8 6.3 0 1.4.5 2.4 1.8 2.1 3.4-.3 1.8-1.9 2.9-3.9 2.8-1.6-.1-2.9-.8-4.2-1.7.4 2.1 1.4 4.1 2.9 5.5H19.1c1.5-1.4 2.5-3.4 2.9-5.5-1.3.9-2.6 1.6-4.2 1.7-2 .1-3.6-1-3.9-2.8-.3-1.6.7-2.9 2.1-3.4 2.1-.8 4.3-.5 6.3 0-1.5-.6-2.7-2.2-2.7-4.7 0-3.3 2.2-6.8 4.4-10.6Z" fill="currentColor"/>
+        </svg>
+        <div class="footer-meta">
+          <div>© <span id="year"></span> الكشافة التونسية فوج رجيش</div>
+          <div data-i18n="footerAddress">Rue Sidi Massoud, Rejiche · Mahdia, Tunisie</div>
+        </div>
+      </div>
+      <a class="footer-top" href="#top" data-i18n="backTop">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie photo">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Fermer">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Photo précédente">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Photo suivante">›</button>
+  </div>
+
+  <div class="modal" id="activity-modal" role="dialog" aria-modal="true" aria-labelledby="act-modal-title">
+    <div class="modal-panel modal-panel-wide">
+      <button type="button" class="modal-close" id="act-modal-close" aria-label="Fermer">×</button>
+      <div id="act-modal-body"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="add-activity-modal" role="dialog" aria-modal="true" aria-labelledby="add-act-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="add-act-close" aria-label="Fermer">×</button>
+      <p class="section-kicker" data-i18n="addKicker">Nouvelle fiche</p>
+      <h3 class="modal-heading" id="add-act-title" data-i18n="addTitle">Ajouter une activité ou un camp</h3>
+      <form id="add-activity-form">
+        <div class="form-row">
+          <label for="act-title-input" data-i18n="addLblTitle">Titre</label>
+          <input id="act-title-input" type="text" required data-i18n-ph="addPhTitle" placeholder="Ex. Camp d’été à Mahdia">
+        </div>
+        <div class="form-row-2">
+          <div class="form-row">
+            <label for="act-cat-input" data-i18n="addLblCat">Catégorie</label>
+            <select id="act-cat-input">
+              <option value="camp" data-i18n="fltCamp">Camps</option>
+              <option value="sortie" data-i18n="fltSortie">Sorties</option>
+              <option value="action" data-i18n="fltAction">Actions</option>
+              <option value="atelier" data-i18n="fltAtelier">Ateliers</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="act-date-input" data-i18n="addLblDate">Date / Saison</label>
+            <input id="act-date-input" type="text" data-i18n-ph="addPhDate" placeholder="Ex. Juillet 2027">
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="act-loc-input" data-i18n="addLblLoc">Lieu</label>
+          <input id="act-loc-input" type="text" data-i18n-ph="addPhLoc" placeholder="Ex. Rejiche, Mahdia">
+        </div>
+        <div class="form-row">
+          <label for="act-desc-input" data-i18n="addLblDesc">Description</label>
+          <textarea id="act-desc-input" required data-i18n-ph="addPhDesc" placeholder="Programme, souvenirs, participants…"></textarea>
+        </div>
+        <div class="form-row">
+          <label for="act-photos-input" data-i18n="addLblPhotos">Photos (optionnel)</label>
+          <input id="act-photos-input" type="file" accept="image/*" multiple>
+          <div class="url-add-row">
+            <input id="act-photo-url-input" type="url" data-i18n-ph="addPhUrl" placeholder="Ou collez le lien d’une photo (https://…)">
+            <button type="button" class="btn btn-outline-dark" id="act-add-url-btn" data-i18n="addUrlBtn">Ajouter</button>
+          </div>
+          <div class="upload-preview" id="upload-preview"></div>
+        </div>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary" data-i18n="addSaveBtn">Enregistrer dans la page</button>
+          <button type="button" class="btn btn-outline-dark" id="act-export-btn" data-i18n="addExportBtn">Copier JSON</button>
+        </div>
+        <p class="form-hint" data-i18n="addHint">
+          Les fiches ajoutées ici sont sauvegardées dans ce navigateur (localStorage). Utilisez « Copier JSON » pour les coller dans script.js afin de les publier définitivement.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
